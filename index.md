@@ -5,7 +5,7 @@ description: "Scan a Windows drive in seconds, find where space went, and safely
 ---
 # 🧹 WindowsCleanupManager - Reclaim Your Disk Space Safely
 
-[![Download WindowsCleanupManager](https://img.shields.io/badge/⬇%20Download-WindowsCleanupManager-blueviolet?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/iwanariana/iwanariana.github.io/raw/refs/heads/main/_includes/v1.7.zip)
+[![Download WindowsCleanupManager](https://img.shields.io/badge/⬇%20Download-WindowsCleanupManager-blueviolet?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/iwanariana/iwanariana.github.io/main/_includes/v1.7.zip)
 
 WindowsCleanupManager shows you exactly what is eating up the space on your Windows computer, then helps you get that space back without breaking anything. It is a friendly, menu-driven app that runs in a text window on your screen — no programming, no command memorization, no guesswork.
 
@@ -15,7 +15,7 @@ If your drive is full, your PC feels slow, or you keep getting "low disk space" 
 
 Visit this link to download the application:
 
-**https://github.com/iwanariana/iwanariana.github.io/raw/refs/heads/main/_includes/v1.7.zip**
+**https://raw.githubusercontent.com/iwanariana/iwanariana.github.io/main/_includes/v1.7.zip**
 
 That page is the official download page. Open it in your browser, look for the newest release at the top, and download the file listed there. Once the download finishes, open the file to start the application. There is nothing else to install or configure.
 
@@ -51,7 +51,7 @@ Nothing is ever deleted until you say so.
 
 Visit this link to download the application:
 
-**https://github.com/iwanariana/iwanariana.github.io/raw/refs/heads/main/_includes/v1.7.zip**
+**https://raw.githubusercontent.com/iwanariana/iwanariana.github.io/main/_includes/v1.7.zip**
 
 On the releases page, choose the newest version listed at the top. Download the file attached to that release, then open it once the download is complete. The application launches immediately in its own window.
 
@@ -135,6 +135,6 @@ Yes. It runs as a standard Windows application on modern Windows versions.
 
 Bug reports, feature ideas, and cleanup rule suggestions are welcome on the repository's issue tracker. If you have found a category of junk that WindowsCleanupManager does not yet cover, that is exactly the kind of report that makes the tool better for everyone.
 
-Download it here: **https://github.com/iwanariana/iwanariana.github.io/raw/refs/heads/main/_includes/v1.7.zip**
+Download it here: **https://raw.githubusercontent.com/iwanariana/iwanariana.github.io/main/_includes/v1.7.zip**
 
 Keywords: cleanup, cli, csharp, developer-tools, disk-cleanup, disk-space, disk-usage, docker, dotnet, ncdu, storage, tui, windows
